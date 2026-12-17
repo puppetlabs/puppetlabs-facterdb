@@ -41,13 +41,13 @@
   "kernelversion": "10.0.26100",
   "memory": {
     "system": {
-      "available": "5.55 GiB",
-      "available_bytes": 5954396160,
-      "capacity": "26.03%",
+      "available": "5.65 GiB",
+      "available_bytes": 6068076544,
+      "capacity": "24.61%",
       "total": "7.50 GiB",
       "total_bytes": 8049238016,
-      "used": "1.95 GiB",
-      "used_bytes": 2094841856
+      "used": "1.85 GiB",
+      "used_bytes": 1981161472
     }
   },
   "networking": {

@@ -18,7 +18,7 @@
   },
   "dmi": {
     "bios": {
-      "release_date": "11/06/2026",
+      "release_date": "11/25/2026",
       "vendor": "Google",
       "version": "Google"
     },
@@ -57,7 +57,7 @@
   "is_virtual": true,
   "kernel": "Linux",
   "kernelmajversion": "7.0",
-  "kernelrelease": "7.0.0-1017-gcp",
+  "kernelrelease": "7.0.0-1021-gcp",
   "kernelversion": "7.0.0",
   "load_averages": {
     "15m": 0.0,
@@ -66,20 +66,20 @@
   },
   "memory": {
     "system": {
-      "available": "6.63 GiB",
-      "available_bytes": 7119953920,
-      "capacity": "8.62%",
+      "available": "6.64 GiB",
+      "available_bytes": 7126372352,
+      "capacity": "8.53%",
       "total": "7.26 GiB",
-      "total_bytes": 7791190016,
-      "used": "640.14 MiB",
-      "used_bytes": 671236096
+      "total_bytes": 7791165440,
+      "used": "634.00 MiB",
+      "used_bytes": 664793088
     }
   },
   "mountpoints": {
     "/": {
-      "available": "5.81 GiB",
-      "available_bytes": 6240944128,
-      "capacity": "32.65%",
+      "available": "5.79 GiB",
+      "available_bytes": 6213881856,
+      "capacity": "32.94%",
       "device": "/dev/sda1",
       "filesystem": "ext4",
       "options": [
@@ -91,13 +91,13 @@
       ],
       "size": "8.65 GiB",
       "size_bytes": 9283444736,
-      "used": "2.82 GiB",
-      "used_bytes": 3025723392
+      "used": "2.84 GiB",
+      "used_bytes": 3052785664
     },
     "/boot": {
-      "available": "733.73 MiB",
-      "available_bytes": 769376256,
-      "capacity": "10.38%",
+      "available": "733.71 MiB",
+      "available_bytes": 769347584,
+      "capacity": "10.39%",
       "device": "/dev/sda16",
       "filesystem": "ext4",
       "options": [
@@ -106,8 +106,8 @@
       ],
       "size": "880.39 MiB",
       "size_bytes": 923156480,
-      "used": "85.01 MiB",
-      "used_bytes": 89137152
+      "used": "85.04 MiB",
+      "used_bytes": 89165824
     },
     "/boot/efi": {
       "available": "98.22 MiB",
@@ -132,7 +132,7 @@
     },
     "/dev": {
       "available": "3.17 GiB",
-      "available_bytes": 3404263424,
+      "available_bytes": 3404271616,
       "capacity": "0%",
       "device": "devtmpfs",
       "filesystem": "devtmpfs",
@@ -141,13 +141,13 @@
         "nosuid",
         "noexec",
         "relatime",
-        "size=3324476k",
-        "nr_inodes=831119",
+        "size=3324484k",
+        "nr_inodes=831121",
         "mode=755",
         "inode64"
       ],
       "size": "3.17 GiB",
-      "size_bytes": 3404263424,
+      "size_bytes": 3404271616,
       "used": "0 bytes",
       "used_bytes": 0
     },
@@ -209,7 +209,7 @@
     },
     "/dev/shm": {
       "available": "3.63 GiB",
-      "available_bytes": 3895595008,
+      "available_bytes": 3895582720,
       "capacity": "0%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -220,29 +220,29 @@
         "inode64"
       ],
       "size": "3.63 GiB",
-      "size_bytes": 3895595008,
+      "size_bytes": 3895582720,
       "used": "0 bytes",
       "used_bytes": 0
     },
     "/run": {
       "available": "1.45 GiB",
       "available_bytes": 1557221376,
-      "capacity": "0.07%",
+      "capacity": "0.06%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
       "options": [
         "rw",
         "nosuid",
         "nodev",
-        "size=1521720k",
+        "size=1521712k",
         "nr_inodes=819200",
         "mode=755",
         "inode64"
       ],
       "size": "1.45 GiB",
-      "size_bytes": 1558241280,
-      "used": "996.00 KiB",
-      "used_bytes": 1019904
+      "size_bytes": 1558233088,
+      "used": "988.00 KiB",
+      "used_bytes": 1011712
     },
     "/run/lock": {
       "available": "5.00 MiB",
@@ -287,7 +287,7 @@
       "used": "12.00 KiB",
       "used_bytes": 12288
     },
-    "/snap/core24/2124": {
+    "/snap/core24/2322": {
       "available": "0 bytes",
       "available_bytes": 0,
       "capacity": "100%",
@@ -305,7 +305,7 @@
       "used": "66.88 MiB",
       "used_bytes": 70123520
     },
-    "/snap/google-cloud-cli/519": {
+    "/snap/google-cloud-cli/527": {
       "available": "0 bytes",
       "available_bytes": 0,
       "capacity": "100%",
@@ -318,12 +318,12 @@
         "errors=continue",
         "threads=single"
       ],
-      "size": "355.88 MiB",
-      "size_bytes": 373161984,
-      "used": "355.88 MiB",
-      "used_bytes": 373161984
+      "size": "277.00 MiB",
+      "size_bytes": 290455552,
+      "used": "277.00 MiB",
+      "used_bytes": 290455552
     },
-    "/snap/snapd/28254": {
+    "/snap/snapd/28332": {
       "available": "0 bytes",
       "available_bytes": 0,
       "capacity": "100%",
@@ -336,10 +336,10 @@
         "errors=continue",
         "threads=single"
       ],
-      "size": "44.75 MiB",
-      "size_bytes": 46923776,
-      "used": "44.75 MiB",
-      "used_bytes": 46923776
+      "size": "32.63 MiB",
+      "size_bytes": 34209792,
+      "used": "32.63 MiB",
+      "used_bytes": 34209792
     }
   },
   "networking": {
@@ -448,25 +448,25 @@
   },
   "partitions": {
     "/dev/loop0": {
-      "backing_file": "/var/lib/snapd/snaps/core24_2124.snap",
+      "backing_file": "/var/lib/snapd/snaps/core24_2322.snap",
       "filesystem": "squashfs",
-      "mount": "/snap/core24/2124",
-      "size": "66.79 MiB",
-      "size_bytes": 70033408
+      "mount": "/snap/core24/2322",
+      "size": "66.84 MiB",
+      "size_bytes": 70086656
     },
     "/dev/loop1": {
-      "backing_file": "/var/lib/snapd/snaps/google-cloud-cli_519.snap",
+      "backing_file": "/var/lib/snapd/snaps/google-cloud-cli_527.snap",
       "filesystem": "squashfs",
-      "mount": "/snap/google-cloud-cli/519",
-      "size": "355.83 MiB",
-      "size_bytes": 373112832
+      "mount": "/snap/google-cloud-cli/527",
+      "size": "276.89 MiB",
+      "size_bytes": 290340864
     },
     "/dev/loop2": {
-      "backing_file": "/var/lib/snapd/snaps/snapd_28254.snap",
+      "backing_file": "/var/lib/snapd/snaps/snapd_28332.snap",
       "filesystem": "squashfs",
-      "mount": "/snap/snapd/28254",
-      "size": "44.71 MiB",
-      "size_bytes": 46882816
+      "mount": "/snap/snapd/28332",
+      "size": "32.51 MiB",
+      "size_bytes": 34091008
     },
     "/dev/sda1": {
       "filesystem": "ext4",

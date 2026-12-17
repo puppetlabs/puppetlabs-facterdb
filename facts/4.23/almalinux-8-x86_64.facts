@@ -18,7 +18,7 @@
   },
   "dmi": {
     "bios": {
-      "release_date": "11/06/2026",
+      "release_date": "11/25/2026",
       "vendor": "Google",
       "version": "Google"
     },
@@ -57,7 +57,7 @@
   "is_virtual": true,
   "kernel": "Linux",
   "kernelmajversion": "4.18",
-  "kernelrelease": "4.18.0-553.186.1.el8_10.x86_64",
+  "kernelrelease": "4.18.0-553.198.1.el8_10.x86_64",
   "kernelversion": "4.18.0",
   "load_averages": {
     "15m": 0.0,
@@ -66,20 +66,20 @@
   },
   "memory": {
     "system": {
-      "available": "6.71 GiB",
-      "available_bytes": 7209361408,
-      "capacity": "7.67%",
+      "available": "6.50 GiB",
+      "available_bytes": 6983319552,
+      "capacity": "10.57%",
       "total": "7.27 GiB",
-      "total_bytes": 7808282624,
-      "used": "571.18 MiB",
-      "used_bytes": 598921216
+      "total_bytes": 7808290816,
+      "used": "786.75 MiB",
+      "used_bytes": 824971264
     }
   },
   "mountpoints": {
     "/": {
-      "available": "5.33 GiB",
-      "available_bytes": 5721812992,
-      "capacity": "45.58%",
+      "available": "5.12 GiB",
+      "available_bytes": 5499219968,
+      "capacity": "47.70%",
       "device": "/dev/sda2",
       "filesystem": "xfs",
       "options": [
@@ -94,8 +94,8 @@
       ],
       "size": "9.79 GiB",
       "size_bytes": 10515120128,
-      "used": "4.46 GiB",
-      "used_bytes": 4793307136
+      "used": "4.67 GiB",
+      "used_bytes": 5015900160
     },
     "/boot/efi": {
       "available": "193.66 MiB",
@@ -120,7 +120,7 @@
     },
     "/dev": {
       "available": "3.62 GiB",
-      "available_bytes": 3883753472,
+      "available_bytes": 3883761664,
       "capacity": "0%",
       "device": "devtmpfs",
       "filesystem": "devtmpfs",
@@ -128,12 +128,12 @@
         "rw",
         "seclabel",
         "nosuid",
-        "size=3792728k",
-        "nr_inodes=948182",
+        "size=3792736k",
+        "nr_inodes=948184",
         "mode=755"
       ],
       "size": "3.62 GiB",
-      "size_bytes": 3883753472,
+      "size_bytes": 3883761664,
       "used": "0 bytes",
       "used_bytes": 0
     },
@@ -193,7 +193,7 @@
     },
     "/dev/shm": {
       "available": "3.64 GiB",
-      "available_bytes": 3904139264,
+      "available_bytes": 3904143360,
       "capacity": "0%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -204,7 +204,7 @@
         "nodev"
       ],
       "size": "3.64 GiB",
-      "size_bytes": 3904139264,
+      "size_bytes": 3904143360,
       "used": "0 bytes",
       "used_bytes": 0
     },
@@ -222,13 +222,13 @@
         "mode=755"
       ],
       "size": "3.64 GiB",
-      "size_bytes": 3904139264,
+      "size_bytes": 3904143360,
       "used": "16.36 MiB",
-      "used_bytes": 17149952
+      "used_bytes": 17154048
     },
     "/run/user/1000": {
-      "available": "744.65 MiB",
-      "available_bytes": 780824576,
+      "available": "744.66 MiB",
+      "available_bytes": 780828672,
       "capacity": "0%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -238,19 +238,19 @@
         "nosuid",
         "nodev",
         "relatime",
-        "size=762524k",
+        "size=762528k",
         "mode=700",
         "uid=1000",
         "gid=1000"
       ],
-      "size": "744.65 MiB",
-      "size_bytes": 780824576,
+      "size": "744.66 MiB",
+      "size_bytes": 780828672,
       "used": "0 bytes",
       "used_bytes": 0
     },
     "/sys/fs/cgroup": {
       "available": "3.64 GiB",
-      "available_bytes": 3904139264,
+      "available_bytes": 3904143360,
       "capacity": "0%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -263,7 +263,7 @@
         "mode=755"
       ],
       "size": "3.64 GiB",
-      "size_bytes": 3904139264,
+      "size_bytes": 3904143360,
       "used": "0 bytes",
       "used_bytes": 0
     }

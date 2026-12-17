@@ -18,7 +18,7 @@
   },
   "dmi": {
     "bios": {
-      "release_date": "11/06/2026",
+      "release_date": "11/25/2026",
       "vendor": "Google",
       "version": "Google"
     },
@@ -57,7 +57,7 @@
   "is_virtual": true,
   "kernel": "Linux",
   "kernelmajversion": "5.14",
-  "kernelrelease": "5.14.0-741.22.1.el9_9.aarch64",
+  "kernelrelease": "5.14.0-741.35.1.el9_9.aarch64",
   "kernelversion": "5.14.0",
   "load_averages": {
     "15m": 0.0,
@@ -66,20 +66,20 @@
   },
   "memory": {
     "system": {
-      "available": "6.84 GiB",
-      "available_bytes": 7343316992,
-      "capacity": "7.84%",
+      "available": "6.90 GiB",
+      "available_bytes": 7409885184,
+      "capacity": "7.00%",
       "total": "7.42 GiB",
       "total_bytes": 7967682560,
-      "used": "595.44 MiB",
-      "used_bytes": 624365568
+      "used": "531.96 MiB",
+      "used_bytes": 557797376
     }
   },
   "mountpoints": {
     "/": {
-      "available": "15.12 GiB",
-      "available_bytes": 16230346752,
-      "capacity": "23.43%",
+      "available": "15.02 GiB",
+      "available_bytes": 16132202496,
+      "capacity": "23.89%",
       "device": "/dev/nvme0n1p2",
       "filesystem": "xfs",
       "options": [
@@ -94,8 +94,8 @@
       ],
       "size": "19.74 GiB",
       "size_bytes": 21195915264,
-      "used": "4.62 GiB",
-      "used_bytes": 4965568512
+      "used": "4.72 GiB",
+      "used_bytes": 5063712768
     },
     "/boot/efi": {
       "available": "192.05 MiB",
@@ -120,7 +120,7 @@
     },
     "/dev": {
       "available": "3.69 GiB",
-      "available_bytes": 3961065472,
+      "available_bytes": 3961053184,
       "capacity": "0%",
       "device": "devtmpfs",
       "filesystem": "devtmpfs",
@@ -128,13 +128,13 @@
         "rw",
         "seclabel",
         "nosuid",
-        "size=3868228k",
-        "nr_inodes=967057",
+        "size=3868216k",
+        "nr_inodes=967054",
         "mode=755",
         "inode64"
       ],
       "size": "3.69 GiB",
-      "size_bytes": 3961065472,
+      "size_bytes": 3961053184,
       "used": "0 bytes",
       "used_bytes": 0
     },

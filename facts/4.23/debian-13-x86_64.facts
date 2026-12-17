@@ -18,7 +18,7 @@
   },
   "dmi": {
     "bios": {
-      "release_date": "11/06/2026",
+      "release_date": "11/25/2026",
       "vendor": "Google",
       "version": "Google"
     },
@@ -57,8 +57,8 @@
   "is_virtual": true,
   "kernel": "Linux",
   "kernelmajversion": "6.12",
-  "kernelrelease": "6.12.117+deb13-cloud-amd64",
-  "kernelversion": "6.12.117",
+  "kernelrelease": "6.12.121+deb13-cloud-amd64",
+  "kernelversion": "6.12.121",
   "load_averages": {
     "15m": 0.0,
     "1m": 0.0,
@@ -66,20 +66,20 @@
   },
   "memory": {
     "system": {
-      "available": "6.73 GiB",
-      "available_bytes": 7223078912,
-      "capacity": "7.43%",
+      "available": "6.66 GiB",
+      "available_bytes": 7152979968,
+      "capacity": "8.33%",
       "total": "7.27 GiB",
-      "total_bytes": 7802781696,
-      "used": "552.85 MiB",
-      "used_bytes": 579702784
+      "total_bytes": 7802769408,
+      "used": "619.69 MiB",
+      "used_bytes": 649789440
     }
   },
   "mountpoints": {
     "/": {
-      "available": "6.88 GiB",
-      "available_bytes": 7389577216,
-      "capacity": "24.47%",
+      "available": "6.87 GiB",
+      "available_bytes": 7375319040,
+      "capacity": "24.62%",
       "device": "/dev/sda1",
       "filesystem": "ext4",
       "options": [
@@ -90,8 +90,8 @@
       ],
       "size": "9.62 GiB",
       "size_bytes": 10330861568,
-      "used": "2.23 GiB",
-      "used_bytes": 2394402816
+      "used": "2.24 GiB",
+      "used_bytes": 2408660992
     },
     "/boot/efi": {
       "available": "114.82 MiB",
@@ -193,7 +193,7 @@
     },
     "/dev/shm": {
       "available": "3.63 GiB",
-      "available_bytes": 3901386752,
+      "available_bytes": 3901378560,
       "capacity": "0.00%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -204,13 +204,13 @@
         "inode64"
       ],
       "size": "3.63 GiB",
-      "size_bytes": 3901390848,
+      "size_bytes": 3901382656,
       "used": "4.00 KiB",
       "used_bytes": 4096
     },
     "/run": {
-      "available": "743.68 MiB",
-      "available_bytes": 779804672,
+      "available": "743.69 MiB",
+      "available_bytes": 779812864,
       "capacity": "0.06%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -226,8 +226,8 @@
       ],
       "size": "744.13 MiB",
       "size_bytes": 780279808,
-      "used": "464.00 KiB",
-      "used_bytes": 475136
+      "used": "456.00 KiB",
+      "used_bytes": 466944
     },
     "/run/credentials/getty@tty1.service": {
       "available": "1.00 MiB",
@@ -394,7 +394,7 @@
     },
     "/tmp": {
       "available": "3.63 GiB",
-      "available_bytes": 3901386752,
+      "available_bytes": 3901382656,
       "capacity": "0.00%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -402,11 +402,12 @@
         "rw",
         "nosuid",
         "nodev",
+        "size=3809948k",
         "nr_inodes=1048576",
         "inode64"
       ],
       "size": "3.63 GiB",
-      "size_bytes": 3901390848,
+      "size_bytes": 3901386752,
       "used": "4.00 KiB",
       "used_bytes": 4096
     }
@@ -500,18 +501,18 @@
       "description": "Debian GNU/Linux 13 (trixie)",
       "id": "Debian",
       "release": {
-        "full": "13.7",
+        "full": "13.8",
         "major": "13",
-        "minor": "7"
+        "minor": "8"
       }
     },
     "family": "Debian",
     "hardware": "x86_64",
     "name": "Debian",
     "release": {
-      "full": "13.7",
+      "full": "13.8",
       "major": "13",
-      "minor": "7"
+      "minor": "8"
     },
     "selinux": {
       "enabled": false
