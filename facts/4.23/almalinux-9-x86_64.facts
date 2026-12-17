@@ -18,7 +18,7 @@
   },
   "dmi": {
     "bios": {
-      "release_date": "11/06/2026",
+      "release_date": "11/25/2026",
       "vendor": "Google",
       "version": "Google"
     },
@@ -57,7 +57,7 @@
   "is_virtual": true,
   "kernel": "Linux",
   "kernelmajversion": "5.14",
-  "kernelrelease": "5.14.0-741.22.1.el9_9.x86_64",
+  "kernelrelease": "5.14.0-741.35.1.el9_9.x86_64",
   "kernelversion": "5.14.0",
   "load_averages": {
     "15m": 0.0,
@@ -66,20 +66,20 @@
   },
   "memory": {
     "system": {
-      "available": "6.58 GiB",
-      "available_bytes": 7061770240,
-      "capacity": "9.36%",
+      "available": "6.60 GiB",
+      "available_bytes": 7089668096,
+      "capacity": "9.00%",
       "total": "7.26 GiB",
       "total_bytes": 7791235072,
-      "used": "695.67 MiB",
-      "used_bytes": 729464832
+      "used": "669.07 MiB",
+      "used_bytes": 701566976
     }
   },
   "mountpoints": {
     "/": {
-      "available": "6.59 GiB",
-      "available_bytes": 7076724736,
-      "capacity": "32.34%",
+      "available": "6.56 GiB",
+      "available_bytes": 7044775936,
+      "capacity": "32.64%",
       "device": "/dev/sda2",
       "filesystem": "xfs",
       "options": [
@@ -94,8 +94,8 @@
       ],
       "size": "9.74 GiB",
       "size_bytes": 10458497024,
-      "used": "3.15 GiB",
-      "used_bytes": 3381772288
+      "used": "3.18 GiB",
+      "used_bytes": 3413721088
     },
     "/boot/efi": {
       "available": "192.14 MiB",
@@ -120,7 +120,7 @@
     },
     "/dev": {
       "available": "3.61 GiB",
-      "available_bytes": 3872067584,
+      "available_bytes": 3872059392,
       "capacity": "0%",
       "device": "devtmpfs",
       "filesystem": "devtmpfs",
@@ -128,13 +128,13 @@
         "rw",
         "seclabel",
         "nosuid",
-        "size=3781316k",
-        "nr_inodes=945329",
+        "size=3781308k",
+        "nr_inodes=945327",
         "mode=755",
         "inode64"
       ],
       "size": "3.61 GiB",
-      "size_bytes": 3872067584,
+      "size_bytes": 3872059392,
       "used": "0 bytes",
       "used_bytes": 0
     },

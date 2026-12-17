@@ -18,7 +18,7 @@
   },
   "dmi": {
     "bios": {
-      "release_date": "11/06/2026",
+      "release_date": "11/25/2026",
       "vendor": "Google",
       "version": "Google"
     },
@@ -57,7 +57,7 @@
   "is_virtual": true,
   "kernel": "Linux",
   "kernelmajversion": "6.8",
-  "kernelrelease": "6.8.0-1073-gcp",
+  "kernelrelease": "6.8.0-1077-gcp",
   "kernelversion": "6.8.0",
   "load_averages": {
     "15m": 0.0,
@@ -67,19 +67,19 @@
   "memory": {
     "system": {
       "available": "6.74 GiB",
-      "available_bytes": 7242153984,
-      "capacity": "7.11%",
+      "available_bytes": 7231655936,
+      "capacity": "7.24%",
       "total": "7.26 GiB",
-      "total_bytes": 7796224000,
-      "used": "528.40 MiB",
-      "used_bytes": 554070016
+      "total_bytes": 7796228096,
+      "used": "538.42 MiB",
+      "used_bytes": 564572160
     }
   },
   "mountpoints": {
     "/": {
-      "available": "6.86 GiB",
-      "available_bytes": 7364399104,
-      "capacity": "27.78%",
+      "available": "6.83 GiB",
+      "available_bytes": 7336353792,
+      "capacity": "28.05%",
       "device": "/dev/sda1",
       "filesystem": "ext4",
       "options": [
@@ -90,8 +90,8 @@
       ],
       "size": "9.51 GiB",
       "size_bytes": 10213466112,
-      "used": "2.64 GiB",
-      "used_bytes": 2832289792
+      "used": "2.66 GiB",
+      "used_bytes": 2860335104
     },
     "/boot/efi": {
       "available": "98.28 MiB",
@@ -116,7 +116,7 @@
     },
     "/dev": {
       "available": "3.60 GiB",
-      "available_bytes": 3865657344,
+      "available_bytes": 3865665536,
       "capacity": "0%",
       "device": "devtmpfs",
       "filesystem": "devtmpfs",
@@ -125,13 +125,13 @@
         "nosuid",
         "noexec",
         "relatime",
-        "size=3775056k",
-        "nr_inodes=943764",
+        "size=3775064k",
+        "nr_inodes=943766",
         "mode=755",
         "inode64"
       ],
       "size": "3.60 GiB",
-      "size_bytes": 3865657344,
+      "size_bytes": 3865665536,
       "used": "0 bytes",
       "used_bytes": 0
     },
@@ -191,7 +191,7 @@
     },
     "/dev/shm": {
       "available": "3.63 GiB",
-      "available_bytes": 3898109952,
+      "available_bytes": 3898114048,
       "capacity": "0%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -202,13 +202,13 @@
         "inode64"
       ],
       "size": "3.63 GiB",
-      "size_bytes": 3898109952,
+      "size_bytes": 3898114048,
       "used": "0 bytes",
       "used_bytes": 0
     },
     "/run": {
       "available": "1.45 GiB",
-      "available_bytes": 1558245376,
+      "available_bytes": 1558257664,
       "capacity": "0.06%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -216,15 +216,15 @@
         "rw",
         "nosuid",
         "nodev",
-        "size=1522700k",
+        "size=1522704k",
         "nr_inodes=819200",
         "mode=755",
         "inode64"
       ],
       "size": "1.45 GiB",
-      "size_bytes": 1559244800,
-      "used": "976.00 KiB",
-      "used_bytes": 999424
+      "size_bytes": 1559248896,
+      "used": "968.00 KiB",
+      "used_bytes": 991232
     },
     "/run/credentials/systemd-sysusers.service": {
       "available": "0 bytes",
@@ -267,7 +267,7 @@
     },
     "/run/snapd/ns": {
       "available": "1.45 GiB",
-      "available_bytes": 1558245376,
+      "available_bytes": 1558257664,
       "capacity": "0.06%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -275,15 +275,15 @@
         "rw",
         "nosuid",
         "nodev",
-        "size=1522700k",
+        "size=1522704k",
         "nr_inodes=819200",
         "mode=755",
         "inode64"
       ],
       "size": "1.45 GiB",
-      "size_bytes": 1559244800,
-      "used": "976.00 KiB",
-      "used_bytes": 999424
+      "size_bytes": 1559248896,
+      "used": "968.00 KiB",
+      "used_bytes": 991232
     },
     "/run/snapd/ns/lxd.mnt": {
       "available": "0 bytes",
@@ -322,7 +322,7 @@
       "used": "4.00 KiB",
       "used_bytes": 4096
     },
-    "/snap/core22/2987": {
+    "/snap/core22/3177": {
       "available": "0 bytes",
       "available_bytes": 0,
       "capacity": "100%",
@@ -340,7 +340,7 @@
       "used": "74.13 MiB",
       "used_bytes": 77725696
     },
-    "/snap/core24/2124": {
+    "/snap/core24/2322": {
       "available": "0 bytes",
       "available_bytes": 0,
       "capacity": "100%",
@@ -358,7 +358,7 @@
       "used": "66.88 MiB",
       "used_bytes": 70123520
     },
-    "/snap/google-cloud-cli/519": {
+    "/snap/google-cloud-cli/527": {
       "available": "0 bytes",
       "available_bytes": 0,
       "capacity": "100%",
@@ -371,12 +371,12 @@
         "errors=continue",
         "threads=single"
       ],
-      "size": "355.88 MiB",
-      "size_bytes": 373161984,
-      "used": "355.88 MiB",
-      "used_bytes": 373161984
+      "size": "277.00 MiB",
+      "size_bytes": 290455552,
+      "used": "277.00 MiB",
+      "used_bytes": 290455552
     },
-    "/snap/lxd/41283": {
+    "/snap/lxd/41628": {
       "available": "0 bytes",
       "available_bytes": 0,
       "capacity": "100%",
@@ -389,12 +389,12 @@
         "errors=continue",
         "threads=single"
       ],
-      "size": "116.63 MiB",
-      "size_bytes": 122290176,
-      "used": "116.63 MiB",
-      "used_bytes": 122290176
+      "size": "116.75 MiB",
+      "size_bytes": 122421248,
+      "used": "116.75 MiB",
+      "used_bytes": 122421248
     },
-    "/snap/snapd/28254": {
+    "/snap/snapd/28332": {
       "available": "0 bytes",
       "available_bytes": 0,
       "capacity": "100%",
@@ -407,10 +407,10 @@
         "errors=continue",
         "threads=single"
       ],
-      "size": "44.75 MiB",
-      "size_bytes": 46923776,
-      "used": "44.75 MiB",
-      "used_bytes": 46923776
+      "size": "32.63 MiB",
+      "size_bytes": 34209792,
+      "used": "32.63 MiB",
+      "used_bytes": 34209792
     }
   },
   "networking": {
@@ -519,39 +519,39 @@
   },
   "partitions": {
     "/dev/loop0": {
-      "backing_file": "/var/lib/snapd/snaps/core22_2987.snap",
+      "backing_file": "/var/lib/snapd/snaps/core22_3177.snap",
       "filesystem": "squashfs",
-      "mount": "/snap/core22/2987",
-      "size": "74.02 MiB",
-      "size_bytes": 77619200
+      "mount": "/snap/core22/3177",
+      "size": "74.04 MiB",
+      "size_bytes": 77639680
     },
     "/dev/loop1": {
-      "backing_file": "/var/lib/snapd/snaps/core24_2124.snap",
+      "backing_file": "/var/lib/snapd/snaps/core24_2322.snap",
       "filesystem": "squashfs",
-      "mount": "/snap/core24/2124",
-      "size": "66.79 MiB",
-      "size_bytes": 70033408
+      "mount": "/snap/core24/2322",
+      "size": "66.84 MiB",
+      "size_bytes": 70086656
     },
     "/dev/loop2": {
-      "backing_file": "/var/lib/snapd/snaps/google-cloud-cli_519.snap",
+      "backing_file": "/var/lib/snapd/snaps/google-cloud-cli_527.snap",
       "filesystem": "squashfs",
-      "mount": "/snap/google-cloud-cli/519",
-      "size": "355.83 MiB",
-      "size_bytes": 373112832
+      "mount": "/snap/google-cloud-cli/527",
+      "size": "276.89 MiB",
+      "size_bytes": 290340864
     },
     "/dev/loop3": {
-      "backing_file": "/var/lib/snapd/snaps/lxd_41283.snap",
+      "backing_file": "/var/lib/snapd/snaps/lxd_41628.snap",
       "filesystem": "squashfs",
-      "mount": "/snap/lxd/41283",
-      "size": "116.57 MiB",
-      "size_bytes": 122228736
+      "mount": "/snap/lxd/41628",
+      "size": "116.75 MiB",
+      "size_bytes": 122417152
     },
     "/dev/loop4": {
-      "backing_file": "/var/lib/snapd/snaps/snapd_28254.snap",
+      "backing_file": "/var/lib/snapd/snaps/snapd_28332.snap",
       "filesystem": "squashfs",
-      "mount": "/snap/snapd/28254",
-      "size": "44.71 MiB",
-      "size_bytes": 46882816
+      "mount": "/snap/snapd/28332",
+      "size": "32.51 MiB",
+      "size_bytes": 34091008
     },
     "/dev/sda1": {
       "filesystem": "ext4",

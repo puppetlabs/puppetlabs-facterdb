@@ -41,13 +41,13 @@
   "kernelversion": "10.0.20348",
   "memory": {
     "system": {
-      "available": "5.45 GiB",
-      "available_bytes": 5854355456,
-      "capacity": "27.27%",
+      "available": "5.37 GiB",
+      "available_bytes": 5761728512,
+      "capacity": "28.42%",
       "total": "7.50 GiB",
       "total_bytes": 8049238016,
-      "used": "2.04 GiB",
-      "used_bytes": 2194882560
+      "used": "2.13 GiB",
+      "used_bytes": 2287509504
     }
   },
   "networking": {
@@ -148,32 +148,6 @@
     "platform": "x64-mingw-ucrt",
     "sitedir": "C:/Program Files/Puppet Labs/Puppet/puppet/lib/ruby/site_ruby/4.0.0",
     "version": "4.0.8"
-  },
-  "ssh": {
-    "ecdsa": {
-      "fingerprints": {
-        "sha1": "SSHFP 3 1 0000000000000000000000000000000000000000",
-        "sha256": "SSHFP 3 2 0000000000000000000000000000000000000000000000000000000000000000"
-      },
-      "key": "AAAAscrubbed",
-      "type": "ecdsa-sha2-nistp256"
-    },
-    "ed25519": {
-      "fingerprints": {
-        "sha1": "SSHFP 4 1 0000000000000000000000000000000000000000",
-        "sha256": "SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000"
-      },
-      "key": "AAAAscrubbed",
-      "type": "ssh-ed25519"
-    },
-    "rsa": {
-      "fingerprints": {
-        "sha1": "SSHFP 1 1 0000000000000000000000000000000000000000",
-        "sha256": "SSHFP 1 2 0000000000000000000000000000000000000000000000000000000000000000"
-      },
-      "key": "AAAAscrubbed",
-      "type": "ssh-rsa"
-    }
   },
   "system_uptime": {
     "days": 0,

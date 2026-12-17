@@ -18,7 +18,7 @@
   },
   "dmi": {
     "bios": {
-      "release_date": "11/06/2026",
+      "release_date": "11/25/2026",
       "vendor": "Google",
       "version": "Google"
     },
@@ -57,7 +57,7 @@
   "is_virtual": true,
   "kernel": "Linux",
   "kernelmajversion": "5.14",
-  "kernelrelease": "5.14.0-687.66.1.el9_8.x86_64",
+  "kernelrelease": "5.14.0-741.35.1.el9_9.x86_64",
   "kernelversion": "5.14.0",
   "load_averages": {
     "15m": 0.0,
@@ -66,20 +66,20 @@
   },
   "memory": {
     "system": {
-      "available": "6.35 GiB",
-      "available_bytes": 6818795520,
-      "capacity": "9.36%",
+      "available": "6.34 GiB",
+      "available_bytes": 6807777280,
+      "capacity": "9.50%",
       "total": "7.01 GiB",
-      "total_bytes": 7522885632,
-      "used": "671.47 MiB",
-      "used_bytes": 704090112
+      "total_bytes": 7522799616,
+      "used": "681.90 MiB",
+      "used_bytes": 715022336
     }
   },
   "mountpoints": {
     "/": {
-      "available": "16.40 GiB",
-      "available_bytes": 17613627392,
-      "capacity": "16.90%",
+      "available": "16.35 GiB",
+      "available_bytes": 17558437888,
+      "capacity": "17.16%",
       "device": "/dev/sda2",
       "filesystem": "xfs",
       "options": [
@@ -94,8 +94,8 @@
       ],
       "size": "19.74 GiB",
       "size_bytes": 21195915264,
-      "used": "3.34 GiB",
-      "used_bytes": 3582287872
+      "used": "3.39 GiB",
+      "used_bytes": 3637477376
     },
     "/boot/efi": {
       "available": "192.18 MiB",
@@ -120,7 +120,7 @@
     },
     "/dev": {
       "available": "3.48 GiB",
-      "available_bytes": 3737255936,
+      "available_bytes": 3737157632,
       "capacity": "0%",
       "device": "devtmpfs",
       "filesystem": "devtmpfs",
@@ -128,13 +128,13 @@
         "rw",
         "seclabel",
         "nosuid",
-        "size=3649664k",
-        "nr_inodes=912416",
+        "size=3649568k",
+        "nr_inodes=912392",
         "mode=755",
         "inode64"
       ],
       "size": "3.48 GiB",
-      "size_bytes": 3737255936,
+      "size_bytes": 3737157632,
       "used": "0 bytes",
       "used_bytes": 0
     },
@@ -197,7 +197,7 @@
     },
     "/dev/shm": {
       "available": "3.50 GiB",
-      "available_bytes": 3761442816,
+      "available_bytes": 3761397760,
       "capacity": "0%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -209,13 +209,13 @@
         "inode64"
       ],
       "size": "3.50 GiB",
-      "size_bytes": 3761442816,
+      "size_bytes": 3761397760,
       "used": "0 bytes",
       "used_bytes": 0
     },
     "/run": {
       "available": "1.39 GiB",
-      "available_bytes": 1495748608,
+      "available_bytes": 1495724032,
       "capacity": "0.59%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -224,15 +224,15 @@
         "seclabel",
         "nosuid",
         "nodev",
-        "size=1469316k",
+        "size=1469300k",
         "nr_inodes=819200",
         "mode=755",
         "inode64"
       ],
       "size": "1.40 GiB",
-      "size_bytes": 1504579584,
-      "used": "8.42 MiB",
-      "used_bytes": 8830976
+      "size_bytes": 1504563200,
+      "used": "8.43 MiB",
+      "used_bytes": 8839168
     },
     "/run/credentials/systemd-sysctl.service": {
       "available": "0 bytes",
@@ -315,8 +315,8 @@
       "used_bytes": 0
     },
     "/run/user/1000": {
-      "available": "717.44 MiB",
-      "available_bytes": 752287744,
+      "available": "717.43 MiB",
+      "available_bytes": 752279552,
       "capacity": "0%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -326,15 +326,15 @@
         "nosuid",
         "nodev",
         "relatime",
-        "size=734656k",
-        "nr_inodes=183664",
+        "size=734648k",
+        "nr_inodes=183662",
         "mode=700",
         "uid=1000",
         "gid=1000",
         "inode64"
       ],
-      "size": "717.44 MiB",
-      "size_bytes": 752287744,
+      "size": "717.43 MiB",
+      "size_bytes": 752279552,
       "used": "0 bytes",
       "used_bytes": 0
     }
@@ -423,21 +423,21 @@
     "architecture": "x86_64",
     "distro": {
       "codename": "Blue Onyx",
-      "description": "Rocky Linux release 9.8 (Blue Onyx)",
+      "description": "Rocky Linux release 9.9 (Blue Onyx)",
       "id": "Rocky",
       "release": {
-        "full": "9.8",
+        "full": "9.9",
         "major": "9",
-        "minor": "8"
+        "minor": "9"
       }
     },
     "family": "RedHat",
     "hardware": "x86_64",
     "name": "Rocky",
     "release": {
-      "full": "9.8",
+      "full": "9.9",
       "major": "9",
-      "minor": "8"
+      "minor": "9"
     },
     "selinux": {
       "config_mode": "enforcing",

@@ -18,7 +18,7 @@
   },
   "dmi": {
     "bios": {
-      "release_date": "11/06/2026",
+      "release_date": "11/25/2026",
       "vendor": "Google",
       "version": "Google"
     },
@@ -57,7 +57,7 @@
   "is_virtual": true,
   "kernel": "Linux",
   "kernelmajversion": "4.18",
-  "kernelrelease": "4.18.0-553.186.1.el8_10.x86_64",
+  "kernelrelease": "4.18.0-553.198.1.el8_10.x86_64",
   "kernelversion": "4.18.0",
   "load_averages": {
     "15m": 0.0,
@@ -66,20 +66,20 @@
   },
   "memory": {
     "system": {
-      "available": "6.45 GiB",
-      "available_bytes": 6930477056,
-      "capacity": "8.08%",
+      "available": "6.44 GiB",
+      "available_bytes": 6918328320,
+      "capacity": "8.24%",
       "total": "7.02 GiB",
-      "total_bytes": 7539851264,
-      "used": "581.14 MiB",
-      "used_bytes": 609374208
+      "total_bytes": 7539855360,
+      "used": "592.73 MiB",
+      "used_bytes": 621527040
     }
   },
   "mountpoints": {
     "/": {
-      "available": "13.15 GiB",
-      "available_bytes": 14119587840,
-      "capacity": "33.56%",
+      "available": "12.99 GiB",
+      "available_bytes": 13948923904,
+      "capacity": "34.37%",
       "device": "/dev/sda2",
       "filesystem": "xfs",
       "options": [
@@ -94,8 +94,8 @@
       ],
       "size": "19.79 GiB",
       "size_bytes": 21252538368,
-      "used": "6.64 GiB",
-      "used_bytes": 7132950528
+      "used": "6.80 GiB",
+      "used_bytes": 7303614464
     },
     "/boot/efi": {
       "available": "193.67 MiB",
@@ -120,7 +120,7 @@
     },
     "/dev": {
       "available": "3.49 GiB",
-      "available_bytes": 3748773888,
+      "available_bytes": 3748777984,
       "capacity": "0%",
       "device": "devtmpfs",
       "filesystem": "devtmpfs",
@@ -128,12 +128,12 @@
         "rw",
         "seclabel",
         "nosuid",
-        "size=3660912k",
-        "nr_inodes=915228",
+        "size=3660916k",
+        "nr_inodes=915229",
         "mode=755"
       ],
       "size": "3.49 GiB",
-      "size_bytes": 3748773888,
+      "size_bytes": 3748777984,
       "used": "0 bytes",
       "used_bytes": 0
     },

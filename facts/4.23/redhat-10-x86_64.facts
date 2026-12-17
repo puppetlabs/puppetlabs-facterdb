@@ -18,7 +18,7 @@
   },
   "dmi": {
     "bios": {
-      "release_date": "11/06/2026",
+      "release_date": "11/25/2026",
       "vendor": "Google",
       "version": "Google"
     },
@@ -57,7 +57,7 @@
   "is_virtual": true,
   "kernel": "Linux",
   "kernelmajversion": "6.12",
-  "kernelrelease": "6.12.0-264.16.1.el10_3.x86_64",
+  "kernelrelease": "6.12.0-264.25.1.el10_3.x86_64",
   "kernelversion": "6.12.0",
   "load_averages": {
     "15m": 0.0,
@@ -66,20 +66,20 @@
   },
   "memory": {
     "system": {
-      "available": "6.38 GiB",
-      "available_bytes": 6850461696,
-      "capacity": "8.92%",
+      "available": "6.37 GiB",
+      "available_bytes": 6842802176,
+      "capacity": "9.02%",
       "total": "7.00 GiB",
-      "total_bytes": 7521255424,
-      "used": "639.72 MiB",
-      "used_bytes": 670793728
+      "total_bytes": 7521247232,
+      "used": "647.02 MiB",
+      "used_bytes": 678445056
     }
   },
   "mountpoints": {
     "/": {
-      "available": "16.25 GiB",
-      "available_bytes": 17450037248,
-      "capacity": "17.67%",
+      "available": "16.22 GiB",
+      "available_bytes": 17414823936,
+      "capacity": "17.84%",
       "device": "/dev/sda2",
       "filesystem": "xfs",
       "options": [
@@ -94,8 +94,8 @@
       ],
       "size": "19.74 GiB",
       "size_bytes": 21195915264,
-      "used": "3.49 GiB",
-      "used_bytes": 3745878016
+      "used": "3.52 GiB",
+      "used_bytes": 3781091328
     },
     "/boot/efi": {
       "available": "190.84 MiB",
@@ -120,7 +120,7 @@
     },
     "/dev": {
       "available": "3.47 GiB",
-      "available_bytes": 3730399232,
+      "available_bytes": 3730243584,
       "capacity": "0%",
       "device": "devtmpfs",
       "filesystem": "devtmpfs",
@@ -128,13 +128,13 @@
         "rw",
         "seclabel",
         "nosuid",
-        "size=3642968k",
-        "nr_inodes=910742",
+        "size=3642816k",
+        "nr_inodes=910704",
         "mode=755",
         "inode64"
       ],
       "size": "3.47 GiB",
-      "size_bytes": 3730399232,
+      "size_bytes": 3730243584,
       "used": "0 bytes",
       "used_bytes": 0
     },
@@ -199,7 +199,7 @@
     },
     "/dev/shm": {
       "available": "3.50 GiB",
-      "available_bytes": 3760627712,
+      "available_bytes": 3760623616,
       "capacity": "0%",
       "device": "tmpfs",
       "filesystem": "tmpfs",
@@ -211,7 +211,7 @@
         "inode64"
       ],
       "size": "3.50 GiB",
-      "size_bytes": 3760627712,
+      "size_bytes": 3760623616,
       "used": "0 bytes",
       "used_bytes": 0
     },
