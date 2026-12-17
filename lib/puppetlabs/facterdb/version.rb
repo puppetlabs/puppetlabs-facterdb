@@ -4,5 +4,5 @@ module Puppetlabs; end
 module Puppetlabs::FacterDB; end
 
 module Puppetlabs::FacterDB::Version
-  STRING = '0.1.0'
+  STRING = '0.1.1'
 end
